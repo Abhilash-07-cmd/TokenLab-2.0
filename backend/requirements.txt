@@ -1,0 +1,6 @@
+
+fastapi>=0.110
+uvicorn[standard]>=0.29
+tiktoken>=0.7
+regex>=2023.12
+pydantic>=2.6
